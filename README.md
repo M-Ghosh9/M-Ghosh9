@@ -2,7 +2,7 @@
 - Research Software Engineer at the Center for Health Economics and Policy Innovation (CHEPI)
 - PhD Computational Health, Imperial College London
 - Masters in Human and Biological Robotics, Imperial College London
-- Bachelors in Computer Science and Engineering, Preidency University
+- Bachelors in Computer Science and Engineering, Presidency University
 - 👀 I’m interested in software for Healthcare/HealthTech
 - 🌱 I’m developing my skills in Machine Learning, Deep Learning, Python, and Big Data Analytics
 - 💞️ I’m looking to collaborate on integrating Engineering and Healthcare
